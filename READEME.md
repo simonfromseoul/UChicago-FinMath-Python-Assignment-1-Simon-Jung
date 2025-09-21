@@ -17,8 +17,8 @@ Example:
 ## Quick Start
 1) Set your CSV path and options in `main.py`:
    ```python
-   CSV_PATH = "/market_data.csv"
-   STRATEGY = "Momentum"  # or "MovingAverageCrossover"
+   CSV_PATH = "market_data.csv"
+   STRATEGY = "Momentum"  # or "MovingAverageCrossover" (submitted result is Momentum)
    START_CASH = 100_000.0
    SYMBOL = ""            # leave "" to auto-pick first symbol (APPL)
    REPORT_PATH = "performance.md"
