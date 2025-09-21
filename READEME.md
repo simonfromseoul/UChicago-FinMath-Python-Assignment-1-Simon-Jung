@@ -17,10 +17,10 @@ Example:
 ## Quick Start
 1) Set your CSV path and options in `main.py`:
    ```python
-   CSV_PATH = "/absolute/path/to/market_data.csv"
+   CSV_PATH = "/market_data.csv"
    STRATEGY = "Momentum"  # or "MovingAverageCrossover"
    START_CASH = 100_000.0
-   SYMBOL = ""            # leave "" to auto-pick first symbol
+   SYMBOL = ""            # leave "" to auto-pick first symbol (APPL)
    REPORT_PATH = "performance.md"
 2) Run:
 python main.py
